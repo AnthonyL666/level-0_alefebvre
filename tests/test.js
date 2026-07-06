@@ -2,7 +2,7 @@ var assert = require('assert')
 const { sayHello } = require('../lib')
 
 function testWho(who) {
-	re = new RegExp(`Hello from ${who}!`)
+	re = new RegExp(`Hello from ${who}!\n$SUPER_SECRET\n`)
 	assert.match(sayHello(who), re)
 }
 
